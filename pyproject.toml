@@ -1,10 +1,10 @@
 [project]
 dependencies = [
-  "selenium>=4.38.0",
-  "tldextract>=5.3.0",
+  "selenium>=4.55.0",
+  "tldextract>=5.4.0",
 ]
 description = "Machine-readable .txt blocklist of scam URLs and IP Addresses from the Global Anti Scam Organization website, updated once a day."
 name = "GlobalAntiScamOrg-blocklist"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 version = "0.0.1"

@@ -26,7 +26,7 @@ The URLs and IP Addresses in this blocklist are compiled by the **Global Anti Sc
 
 ## Requirements
 
-- Python 3.14+
+- Python 3.15+
 - [uv](https://docs.astral.sh/uv)
 
 ## Libraries/Frameworks used
